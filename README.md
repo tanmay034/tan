@@ -8,9 +8,9 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/tan)
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 5 |
-| Implementations stored | 7 |
-| Platforms | 1 |
+| Problems archived | 6 |
+| Implementations stored | 8 |
+| Platforms | 2 |
 | Languages | 3 |
 
 ## Difficulty Distribution
@@ -18,9 +18,9 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/tan)
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
 | Easy | 0 | 0% |
-| Medium | 4 | 80% |
+| Medium | 4 | 66.7% |
 | Hard | 0 | 0% |
-| Unknown | 1 | 20% |
+| Unknown | 2 | 33.3% |
 
 ## Statistics
 
@@ -32,27 +32,29 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/tan)
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Arrays | 2 | 40% |
-| Strings | 3 | 60% |
+| Arrays | 3 | 50% |
+| Strings | 3 | 50% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `cpp` | 3 | 42.9% |
-| `java` | 3 | 42.9% |
-| `python` | 1 | 14.3% |
+| `cpp` | 4 | 50% |
+| `java` | 3 | 37.5% |
+| `python` | 1 | 12.5% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
+| GFG | 1 |
 | LeetCode | 5 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| GFG | [1. Minimum Jumps](./GeeksforGeeks/Arrays/0001-minimum-jumps/minimum-jumps-optimal.cpp) | Arrays | Unknown | `cpp` | 2026-12-03 |
 | LeetCode | [1202. Smallest String With Swaps](./LeetCode/Strings/1202-smallest-string-with-swaps/solution.cpp) | Strings | Medium | `cpp`, `java` | 2026-12-03 |
 | LeetCode | [97. Interleaving String](./LeetCode/Strings/0097-interleaving-string/solution.java) | Strings | Medium | `cpp`, `java` | 2026-12-03 |
 | LeetCode | [Interleaving String](./LeetCode/Strings/interleaving-string/solution.java) | Strings | Unknown | `java` | 2026-12-03 |
