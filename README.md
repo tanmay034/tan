@@ -8,19 +8,19 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/tan)
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 3 |
-| Implementations stored | 3 |
+| Problems archived | 4 |
+| Implementations stored | 4 |
 | Platforms | 1 |
-| Languages | 2 |
+| Languages | 3 |
 
 ## Difficulty Distribution
 
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
 | Easy | 0 | 0% |
-| Medium | 3 | 100% |
+| Medium | 3 | 75% |
 | Hard | 0 | 0% |
-| Unknown | 0 | 0% |
+| Unknown | 1 | 25% |
 
 ## Statistics
 
@@ -32,26 +32,28 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/tan)
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Arrays | 2 | 66.7% |
-| Strings | 1 | 33.3% |
+| Arrays | 2 | 50% |
+| Strings | 2 | 50% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `cpp` | 2 | 66.7% |
-| `python` | 1 | 33.3% |
+| `cpp` | 2 | 50% |
+| `java` | 1 | 25% |
+| `python` | 1 | 25% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
-| LeetCode | 3 |
+| LeetCode | 4 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [Interleaving String](./LeetCode/Strings/interleaving-string/solution.java) | Strings | Unknown | `java` | 2026-12-03 |
 | LeetCode | [97. Interleaving String](./LeetCode/Strings/0097-interleaving-string/solution.cpp) | Strings | Medium | `cpp` | 2026-12-03 |
 | LeetCode | [4040. Minimum Operations to Form Subset Sum I](./LeetCode/Arrays/4040-minimum-operations-to-form-subset-sum-i/solution.cpp) | Arrays | Medium | `cpp` | 2026-12-03 |
 | LeetCode | [4039. Sum of Decoded Numbers](./LeetCode/Arrays/4039-sum-of-decoded-numbers/solution.py) | Arrays | Medium | `python` | 2026-12-03 |
