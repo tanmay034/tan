@@ -7,8 +7,8 @@
 | Problem ID | `leetcode:1202` |
 | Difficulty | Medium |
 | Topic | Strings |
-| Link | [Problem Statement](https://leetcode.com/problems/smallest-string-with-swaps/submissions/2208792326/?envType=daily-question&envId=2026-12-03) |
-| Languages | `java` |
+| Link | [Problem Statement](https://leetcode.com/problems/smallest-string-with-swaps/description/?envType=daily-question&envId=2026-12-03) |
+| Languages | `java`, `cpp` |
 | Saved Date | 2026-12-03 |
 
 ## Problem Summary
@@ -70,9 +70,11 @@ Swap s[0] and s[1], s = "abc"
 | Approach | Language | Time | Space | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | Default implementation | `java` | Not documented | Not documented | — |
+| Default implementation | `cpp` | Not documented | Not documented | — |
 
 ## Implementations
 
 - [solution.java](./solution.java) — `java` (Default implementation)
+- [solution.cpp](./solution.cpp) — `cpp` (Default implementation)
 
 <!-- dsasync:problem-readme -->

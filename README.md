@@ -9,7 +9,7 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/tan)
 | Metric | Value |
 | :--- | :--- |
 | Problems archived | 5 |
-| Implementations stored | 6 |
+| Implementations stored | 7 |
 | Platforms | 1 |
 | Languages | 3 |
 
@@ -39,9 +39,9 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/tan)
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `cpp` | 2 | 33.3% |
-| `java` | 3 | 50% |
-| `python` | 1 | 16.7% |
+| `cpp` | 3 | 42.9% |
+| `java` | 3 | 42.9% |
+| `python` | 1 | 14.3% |
 
 ## Platforms
 
@@ -53,7 +53,7 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/tan)
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| LeetCode | [1202. Smallest String With Swaps](./LeetCode/Strings/1202-smallest-string-with-swaps/solution.java) | Strings | Medium | `java` | 2026-12-03 |
+| LeetCode | [1202. Smallest String With Swaps](./LeetCode/Strings/1202-smallest-string-with-swaps/solution.cpp) | Strings | Medium | `cpp`, `java` | 2026-12-03 |
 | LeetCode | [97. Interleaving String](./LeetCode/Strings/0097-interleaving-string/solution.java) | Strings | Medium | `cpp`, `java` | 2026-12-03 |
 | LeetCode | [Interleaving String](./LeetCode/Strings/interleaving-string/solution.java) | Strings | Unknown | `java` | 2026-12-03 |
 | LeetCode | [4040. Minimum Operations to Form Subset Sum I](./LeetCode/Arrays/4040-minimum-operations-to-form-subset-sum-i/solution.cpp) | Arrays | Medium | `cpp` | 2026-12-03 |
