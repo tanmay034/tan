@@ -8,8 +8,8 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/tan)
 
 | Metric | Value |
 | :--- | :--- |
-| Problems archived | 4 |
-| Implementations stored | 5 |
+| Problems archived | 5 |
+| Implementations stored | 6 |
 | Platforms | 1 |
 | Languages | 3 |
 
@@ -18,9 +18,9 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/tan)
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
 | Easy | 0 | 0% |
-| Medium | 3 | 75% |
+| Medium | 4 | 80% |
 | Hard | 0 | 0% |
-| Unknown | 1 | 25% |
+| Unknown | 1 | 20% |
 
 ## Statistics
 
@@ -32,27 +32,28 @@ Public DSASync Profile: [View Profile](https://dsasync.vercel.app/u/tan)
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Arrays | 2 | 50% |
-| Strings | 2 | 50% |
+| Arrays | 2 | 40% |
+| Strings | 3 | 60% |
 
 ## Languages
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `cpp` | 2 | 40% |
-| `java` | 2 | 40% |
-| `python` | 1 | 20% |
+| `cpp` | 2 | 33.3% |
+| `java` | 3 | 50% |
+| `python` | 1 | 16.7% |
 
 ## Platforms
 
 | Platform | Problems |
 | :--- | :--- |
-| LeetCode | 4 |
+| LeetCode | 5 |
 
 ## Recent Problems
 
 | Platform | Problem | Topic | Difficulty | Languages | Saved Date |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| LeetCode | [1202. Smallest String With Swaps](./LeetCode/Strings/1202-smallest-string-with-swaps/solution.java) | Strings | Medium | `java` | 2026-12-03 |
 | LeetCode | [97. Interleaving String](./LeetCode/Strings/0097-interleaving-string/solution.java) | Strings | Medium | `cpp`, `java` | 2026-12-03 |
 | LeetCode | [Interleaving String](./LeetCode/Strings/interleaving-string/solution.java) | Strings | Unknown | `java` | 2026-12-03 |
 | LeetCode | [4040. Minimum Operations to Form Subset Sum I](./LeetCode/Arrays/4040-minimum-operations-to-form-subset-sum-i/solution.cpp) | Arrays | Medium | `cpp` | 2026-12-03 |

@@ -2,8 +2,8 @@
 
 ## Summary
 
-- Problems archived: **4**
-- Implementations stored: **5**
+- Problems archived: **5**
+- Implementations stored: **6**
 - Platforms covered: **1**
 - Languages used: **3**
 
@@ -12,27 +12,28 @@
 | Difficulty | Problems | Share |
 | :--- | :--- | :--- |
 | Easy | 0 | 0% |
-| Medium | 3 | 75% |
+| Medium | 4 | 80% |
 | Hard | 0 | 0% |
-| Unknown | 1 | 25% |
+| Unknown | 1 | 20% |
 
 ## Topic Progress
 
 | Topic | Problems | Share |
 | :--- | :--- | :--- |
-| Arrays | 2 | 50% |
-| Strings | 2 | 50% |
+| Arrays | 2 | 40% |
+| Strings | 3 | 60% |
 
 ## Language Breakdown
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `cpp` | 2 | 40% |
-| `java` | 2 | 40% |
-| `python` | 1 | 20% |
+| `cpp` | 2 | 33.3% |
+| `java` | 3 | 50% |
+| `python` | 1 | 16.7% |
 
 ## Recent Additions
 
+- **LeetCode** — 1202. Smallest String With Swaps (`java`, 2026-12-03)
 - **LeetCode** — 97. Interleaving String (`cpp, java`, 2026-12-03)
 - **LeetCode** — Interleaving String (`java`, 2026-12-03)
 - **LeetCode** — 4040. Minimum Operations to Form Subset Sum I (`cpp`, 2026-12-03)
