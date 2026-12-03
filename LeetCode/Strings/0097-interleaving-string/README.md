@@ -7,8 +7,8 @@
 | Problem ID | `leetcode:97` |
 | Difficulty | Medium |
 | Topic | Strings |
-| Link | [Problem Statement](https://leetcode.com/problems/interleaving-string/submissions/2208787742/) |
-| Languages | `cpp` |
+| Link | [Problem Statement](https://leetcode.com/problems/interleaving-string/description/) |
+| Languages | `cpp`, `java` |
 | Saved Date | 2026-12-03 |
 
 ## Problem Summary
@@ -76,9 +76,11 @@ Output: true
 | Approach | Language | Time | Space | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | Default implementation | `cpp` | Not documented | Not documented | — |
+| Default implementation | `java` | Not documented | Not documented | — |
 
 ## Implementations
 
 - [solution.cpp](./solution.cpp) — `cpp` (Default implementation)
+- [solution.java](./solution.java) — `java` (Default implementation)
 
 <!-- dsasync:problem-readme -->
