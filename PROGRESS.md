@@ -3,7 +3,7 @@
 ## Summary
 
 - Problems archived: **6**
-- Implementations stored: **8**
+- Implementations stored: **9**
 - Platforms covered: **2**
 - Languages used: **3**
 
@@ -27,17 +27,17 @@
 
 | Language | Implementations | Share |
 | :--- | :--- | :--- |
-| `cpp` | 4 | 50% |
-| `java` | 3 | 37.5% |
-| `python` | 1 | 12.5% |
+| `cpp` | 4 | 44.4% |
+| `java` | 3 | 33.3% |
+| `python` | 2 | 22.2% |
 
 ## Recent Additions
 
+- **LeetCode** — 4039. Sum of Decoded Numbers (`python`, 2026-12-05)
 - **GFG** — 1. Minimum Jumps (`cpp`, 2026-12-03)
 - **LeetCode** — 1202. Smallest String With Swaps (`cpp, java`, 2026-12-03)
 - **LeetCode** — 97. Interleaving String (`cpp, java`, 2026-12-03)
 - **LeetCode** — Interleaving String (`java`, 2026-12-03)
 - **LeetCode** — 4040. Minimum Operations to Form Subset Sum I (`cpp`, 2026-12-03)
-- **LeetCode** — 4039. Sum of Decoded Numbers (`python`, 2026-12-03)
 
-Last updated: 2026-12-03 (UTC)
+Last updated: 2026-12-05 (UTC)
